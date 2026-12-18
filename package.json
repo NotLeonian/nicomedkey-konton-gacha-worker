@@ -1,6 +1,6 @@
 {
 	"name": "nicomedkey-konton-gacha-worker",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"type": "module",
 	"description": "nicomedkey.cc の混沌ガチャを定期的に引く Cloudflare Worker",
