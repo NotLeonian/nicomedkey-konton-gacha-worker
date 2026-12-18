@@ -1,6 +1,6 @@
 {
 	"name": "nicomedkey-konton-gacha-worker",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"type": "module",
 	"description": "nicomedkey.cc の混沌ガチャを定期的に引く Cloudflare Worker",
@@ -48,5 +48,10 @@
 				"description": "投稿、bot による返信、ポイント、二重実行を防ぐための状態を保存する D1 データベースです。"
 			}
 		}
+	},
+	"allowScripts": {
+		"esbuild": false,
+		"fsevents": false,
+		"workerd": false
 	}
 }
