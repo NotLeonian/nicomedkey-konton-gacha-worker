@@ -48,5 +48,10 @@
 				"description": "投稿、bot による返信、ポイント、二重実行を防ぐための状態を保存する D1 データベースです。"
 			}
 		}
+	},
+	"allowScripts": {
+		"esbuild": false,
+		"fsevents": false,
+		"workerd": false
 	}
 }
